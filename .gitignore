@@ -1,0 +1,67 @@
+## .NET / Visual Studio / Rider
+
+# Build results
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Visual Studio / MSBuild
+.vs/
+*.rsuser
+*.userprefs
+*.csproj.user
+
+# Rider / IntelliJ
+.idea/
+*.sln.iml
+
+# NuGet
+**/packages/
+*.nupkg
+*.snupkg
+# Uncomment if you want to ignore NuGet lock files
+# packages.lock.json
+
+# dotnet tool / local settings
+.dotnet/
+
+# Logs
+*.log
+
+# Test results
+TestResults/
+
+# Coverage
+coverage/
+coverage.*
+**/*.coverage
+**/*.coveragexml
+
+# OS generated files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Trash
+.Trashes
+
+# Spotlight
+.Spotlight-V100
+
+# Time Machine
+.com.apple.timemachine.donotpresent
+
+# Temporary files
+*.tmp
+*.temp
